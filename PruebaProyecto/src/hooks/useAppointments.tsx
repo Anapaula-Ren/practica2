@@ -6,7 +6,7 @@ export const useAppointments = () => {
   const [isLoading, setIsLoading] = useState<boolean>(true)
   const [error, setError] = useState<string | null>(null)
 
-  // Recuerda cambiar esto por la URL real de tu API o la de tu compañero
+  
   const API_URL = 'http://localhost:5126/api/gestion' 
 
   const fetchCitas = async () => {
